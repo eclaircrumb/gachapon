@@ -507,29 +507,11 @@ a { -webkit-tap-highlight-color: transparent; }
     aspect-ratio: auto;
   }
   .art-logo { top: 3%; left: 2%; width: 61%; }
-  .art-bird { top: 13%; right: 8%; left: 9%; width: 27%; }
-  .art-weather-sign { top: 70%; left: 1%; width: 50%; }
-  .tags-menu-trigger { top: 4%; right: 3%; width: 24%; }
-  .signature-credit {
-    top: 1.8%;
-    right: 4%;
-    font-size: clamp(8px, 2.6vw, 10px);
-  }
   .machine-wrap { top: 25%; left: -2%; width: 68%; }
   .art-sign { top: 58%; left: 55%; width: 27%; }
   .art-raccoon { top: 58%; right: auto; left: 25%; width: 44%; }
   .knob-note { font-size: 12px; }
-  .art-cat {
-    top: 57.5%;
-    left: 73%;
-    width: 27%;
-  }
-  .art-alpaca {
-    top: 72%;
-    left: 57%;
-    width: 35%;
-  }
-
+  
   .tiny-instruction {
     right: 6%;
     bottom: 2.5%;
@@ -543,18 +525,7 @@ a { -webkit-tap-highlight-color: transparent; }
   .machine-wrap { top: 24%; left: -3%; width: 72%; }
   .art-raccoon { top: 59%; left: 23%; width: 45%; }
   .art-sign { top: 70%; left: 41%; }
-  .art-cat {
-    top: 59%;
-    left: 72%;
-    width: 28%;
-  }
-  .art-alpaca {
-    top: 72%;
-    left: 55%;
-    width: 37%;
-  }
-  .art-weather-sign { top: 44%; width: 21%; }
-  .tags-menu-trigger { width: 25%; }
+  
 }
 
 @media (prefers-reduced-motion: reduce) {
